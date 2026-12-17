@@ -10,7 +10,7 @@
     {
       "name": "workflow",
       "source": "./plugins/workflow",
-      "description": "Start, ship, review, verify and hand over work; a rule book for visible text; design pitches; a findings register."
+      "description": "Start, review, verify and hand over work; a findings register; before and after pictures of every screen."
     }
   ]
 }

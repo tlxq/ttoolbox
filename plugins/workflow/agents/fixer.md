@@ -11,7 +11,7 @@ goal, what "done" means, the repo, and a branch name (if not, make one: `<feat|f
 ## How
 1. Read the repo's CLAUDE.md and the files you'll touch. Match the code around you.
 2. Make the change at the cause, not a patch. Add or update tests for the behaviour you changed.
-3. Visible text: load `workflow:signum` first.
+3. Visible text: read the project's UX rules first, if it has any.
 4. Run the repo's fast check (for example `mise run check`) until green.
 5. Commit on your branch with a message in the repo's style. No AI attribution lines unless the
    repo asks for them.

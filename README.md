@@ -15,13 +15,11 @@ runs it on every PR before merge.
 
 ## What's in it
 
-One plugin, `workflow`: 9 skills and 4 agents.
+One plugin, `workflow`: 7 skills and 4 agents.
 
 | Skill | What it does |
 |---|---|
 | `start` | Before the first edit: goal, what "done" means and where, then names the skills and agents it will use. Asks once, with choices, only for what's missing. |
-| `signum` | A rule book for every word and state people see: labels, status words, button verbs, errors, waiting, motion, tap size. Built from GitHub Primer, Apple's HIG and Material 3. |
-| `design-pitch` | Walk the whole flow, ask taste questions as a picker, show a rendered pitch, and only then build. |
 | `find-issues` | A read-only hunt for what's wrong, with evidence, grouped by cause, one long-term fix per group. |
 | `findings-register` | Everything found along the way goes in one table in the plan; urgent items get fixed now. |
 | `finding-to-check` | Every fixed bug also gets the test or lint rule that would have caught it, proven to fail without the fix. |
@@ -32,7 +30,7 @@ One plugin, `workflow`: 9 skills and 4 agents.
 | Agent | What it does |
 |---|---|
 | `verifier` | Proves a change works on the real thing (live URL, browser, phone, another machine) and answers PASS, FAIL or PARTIAL with evidence. Read-only. |
-| `reviewer` | Reviews a diff before it becomes a PR: bugs, missing tests, repo rules, visible text against `signum`. Read-only. |
+| `reviewer` | Reviews a diff before it becomes a PR: bugs, missing tests, repo rules, visible text against the project's UX rules. Read-only. |
 | `fixer` | Builds one change in its own git worktree, so several can run at once. |
 | `researcher` | Reads a lot so the main session doesn't have to, and answers with `file:line` sources. |
 
@@ -75,8 +73,6 @@ flowchart LR
   start --> reviewer
   reviewer --> verifier
   verifier --> handover
-  signum -. rules for visible text .-> reviewer
-  pitch[design-pitch] -. held to .-> signum
   find[find-issues] --> register[findings-register]
   register --> check[finding-to-check]
   verifier -. findings .-> register
@@ -104,7 +100,7 @@ skill from its description. Ask for "the verifier" when something should be prov
 wait report reads only your own local session logs and spends no usage.
 
 The skills read your project's `CLAUDE.md` for its rules (who commits, what to ask first, where the
-design tokens live), so they work best in a repo that has one.
+UX rules and design tokens live), so they work best in a repo that has one.
 
 ## Work on it
 

@@ -1,6 +1,6 @@
 {
   "name": "workflow",
-  "description": "Start, ship, review, verify and hand over work; a rule book for visible text; design pitches; a findings register.",
+  "description": "Start, review, verify and hand over work; a findings register; before and after pictures of every screen.",
   "version": "1.0.0",
   "author": {
     "name": "Tom Larsson"
@@ -9,5 +9,5 @@
   "repository": "https://github.com/tlxq/ttoolbox",
   "license": "MIT",
   "icon": "./assets/icon.png",
-  "keywords": ["workflow", "code-review", "verification", "ux-writing", "git"]
+  "keywords": ["workflow", "code-review", "verification", "git"]
 }

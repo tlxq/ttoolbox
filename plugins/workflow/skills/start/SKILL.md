@@ -36,14 +36,14 @@ Pick from this map (only what the task needs):
 | Task | Use |
 |---|---|
 | Any change in a repo with a remote | its own branch (`<feat\|fix\|chore>/<short-description>`) and PR, merged when the checks are green; who commits: the project's CLAUDE.md, else the user |
-| Visible text, labels, screens | `signum` first; new screen/flow: `design-pitch` |
+| Visible text, labels, screens | the project's UX rules and word list (its CLAUDE.md names them); a new screen or flow: show the user options to pick from before building |
 | A PR that changes how screens look | `picture-check`, where the project has one |
 | Something broken / "check X" | `find-issues`; findings go in the plan via `findings-register` |
 | Browser checks | Playwright, headless, its own session per agent |
 | Commit message | `commit-proposal` |
 | Two or more independent parts | `fixer` agents in worktrees, in parallel (same repo as the session) |
 | Reading lots of code / docs | `researcher` agent (keeps the main context small) |
-| Before a PR | `reviewer` agent (diff vs rules incl. signum) |
+| Before a PR | `reviewer` agent (diff vs the repo's rules, UX rules included) |
 | Before saying done | `verifier` agent - PASS with evidence, every time |
 | Ending the session | `handover` |
 
