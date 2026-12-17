@@ -35,7 +35,7 @@ Pick from this map (only what the task needs):
 
 | Task | Use |
 |---|---|
-| Any change in a repo with a remote | `ship-branch` (branch → PR → merge when green) |
+| Any change in a repo with a remote | its own branch (`<feat\|fix\|chore>/<short-description>`) and PR, merged when the checks are green; who commits: the project's CLAUDE.md, else the user |
 | Visible text, labels, screens | `signum` first; new screen/flow: `design-pitch` |
 | A PR that changes how screens look | `picture-check`, where the project has one |
 | Something broken / "check X" | `find-issues`; findings go in the plan via `findings-register` |

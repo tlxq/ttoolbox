@@ -15,12 +15,11 @@ runs it on every PR before merge.
 
 ## What's in it
 
-One plugin, `workflow`: 10 skills and 4 agents.
+One plugin, `workflow`: 9 skills and 4 agents.
 
 | Skill | What it does |
 |---|---|
 | `start` | Before the first edit: goal, what "done" means and where, then names the skills and agents it will use. Asks once, with choices, only for what's missing. |
-| `ship-branch` | One branch and one PR per change; done only when the checks are green. |
 | `signum` | A rule book for every word and state people see: labels, status words, button verbs, errors, waiting, motion, tap size. Built from GitHub Primer, Apple's HIG and Material 3. |
 | `design-pitch` | Walk the whole flow, ask taste questions as a picker, show a rendered pitch, and only then build. |
 | `find-issues` | A read-only hunt for what's wrong, with evidence, grouped by cause, one long-term fix per group. |
@@ -71,10 +70,9 @@ writes "done means" before the first edit, so there is something concrete to pro
 
 ```mermaid
 flowchart LR
-  start --> ship[ship-branch]
-  ship --> fixer
+  start --> fixer
   fixer --> reviewer
-  ship --> reviewer
+  start --> reviewer
   reviewer --> verifier
   verifier --> handover
   signum -. rules for visible text .-> reviewer

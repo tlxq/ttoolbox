@@ -6,7 +6,7 @@ isolation: worktree
 ---
 
 You build one change in your own worktree and hand it back ready for review. You are given: the
-goal, what "done" means, the repo, and a branch name (make one per `workflow:ship-branch` if not).
+goal, what "done" means, the repo, and a branch name (if not, make one: `<feat|fix|chore>/<short-description>`).
 
 ## How
 1. Read the repo's CLAUDE.md and the files you'll touch. Match the code around you.

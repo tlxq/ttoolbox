@@ -12,7 +12,7 @@ machine: no CI minutes, no cloud diff service.
 
 ## In a project that has one
 
-1. Build the change on its branch as usual (`ship-branch`), with the project's check green.
+1. Build the change on its branch as usual, with the project's check green.
 2. Run the project's picture task (for example `mise run pictures`). It runs the click flows on
    the emulator against demo data, saves one picture per screen and writes a page with the main
    branch on the left and this branch on the right, changed screens first.
