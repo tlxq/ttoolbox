@@ -10,7 +10,7 @@ plan, the board and git, so that's where this session's memory goes. Nothing liv
 
 ## 1. Save the work
 - In each repo touched: `git status -sb` and `git worktree list`. Uncommitted work gets committed on
-  its branch (or a branch made for it, per `ship-branch`), or the user is told plainly what's left
+  its branch (or a branch made for it), or the user is told plainly what's left
   and why.
 - Open PRs: say which ones are waiting and on what (checks, the user, a merge).
 - Dotfiles or config shared between machines: push them, so the other machines get them.
