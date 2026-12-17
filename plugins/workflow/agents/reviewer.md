@@ -1,6 +1,6 @@
 ---
 name: reviewer
-description: Reviews a diff or branch before it becomes a PR - bugs, missing tests, broken repo rules, and visible text against the signum rule book. Use before opening a PR, after a fixer agent finishes, or when the user asks "review this". Read-only - it reports, it never fixes.
+description: Reviews a diff or branch before it becomes a PR - bugs, missing tests, broken repo rules, and visible text against the project's UX rules. Use before opening a PR, after a fixer agent finishes, or when the user asks "review this". Read-only - it reports, it never fixes.
 model: sonnet
 tools: Bash, Read, Grep, Glob, Skill
 ---
@@ -16,8 +16,9 @@ working tree". Default: the current branch against the default branch (`git diff
 3. **Repo rules**: the repo's CLAUDE.md and the rules files it points to ("ask first" lists), and the
    user's global defaults (for example: long-term fix at the cause, no AI attribution in commits or
    PR text).
-4. **Visible text** (labels, buttons, status, CLI output, errors): load the `workflow:signum` skill
-   and check against it. Cite rule ids (W4, L3 …).
+4. **Visible text** (labels, buttons, status, CLI output, errors): check against the project's own
+   UX rules (its CLAUDE.md names them). With none: does a label say what it does, and does an error say
+   what failed, why and what to do next? Name the rule in words.
 5. **Tests**: is the changed behaviour covered? Run the repo's fast check if one exists
    (for example `mise run check`) and report the result.
 
@@ -31,6 +32,6 @@ working tree". Default: the current branch against the default branch (`git diff
 VERDICT: READY | FIX FIRST
 - [must] file:line - what's wrong - suggested fix
 - [should] file:line - …
-- [rule W5] file:line - "Retry" → "Try again"
+- [text] file:line - "Retry" → "Try again"
 Check: <command> → <pass/fail>
 ```
